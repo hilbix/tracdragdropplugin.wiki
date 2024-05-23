@@ -1,3 +1,7 @@
+FYI: "Rename attachment" was added to this variant.
+
+--------------------------
+
 ```
 trac-admin my-trac initenv
 
